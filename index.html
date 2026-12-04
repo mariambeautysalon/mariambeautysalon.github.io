@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>صالون مريم للسيدات | Maryam Beauty Center</title>
+<meta name="description" content="صالون مريم للسيدات — احجزي موعدك، تواصلي معنا على واتساب، وتابعينا على إنستغرام وفيسبوك.">
+<meta name="theme-color" content="#100e0c">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="صالون مريم للسيدات">
+<meta property="og:description" content="احجزي موعدك وتواصلي معنا بكبسة وحدة">
+<meta property="og:url" content="https://mariambeautysalon.github.io/">
+<meta property="og:image" content="https://mariambeautysalon.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#100e0c; --card:#1a1714; --line:#3a3024;
+    --gold:#d4af5f; --gold2:#f1dc9c; --gold3:#a8803a;
+    --text:#f3ecdf; --muted:#b5a88f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:"Tajawal","Segoe UI",Tahoma,sans-serif;
+    background:
+      radial-gradient(ellipse at 50% -10%, rgba(212,175,95,.18), transparent 60%),
+      radial-gradient(ellipse at 100% 100%, rgba(212,175,95,.07), transparent 50%),
+      var(--bg);
+    color:var(--text); min-height:100vh; min-height:100dvh;
+    display:flex; justify-content:center;
+    padding:28px 18px calc(28px + env(safe-area-inset-bottom));
+  }
+  .wrap{width:100%; max-width:440px}
+  header{text-align:center; margin-bottom:22px}
+  .logo{width:78%; max-width:320px; height:auto; display:block; margin:0 auto 10px;
+        filter:drop-shadow(0 6px 18px rgba(212,175,95,.18))}
+  h1{font-size:22px; font-weight:700; letter-spacing:.3px;
+     background:linear-gradient(90deg,var(--gold3),var(--gold2),var(--gold));
+     -webkit-background-clip:text; background-clip:text; color:transparent}
+  .tag{color:var(--muted); font-size:14px; margin-top:4px}
+
+  .status{display:inline-flex; align-items:center; gap:8px; margin-top:14px;
+          padding:7px 14px; border-radius:30px; font-size:14px; font-weight:500;
+          border:1px solid var(--line); background:rgba(255,255,255,.03)}
+  .dot{width:9px;height:9px;border-radius:50%;background:#888}
+  .open .dot{background:#4cd07d; box-shadow:0 0 0 4px rgba(76,208,125,.15)}
+  .closed .dot{background:#e36a5a}
+
+  .btn{display:flex; align-items:center; gap:14px; width:100%;
+       padding:15px 18px; margin-bottom:12px; border-radius:16px;
+       background:var(--card); border:1px solid var(--line);
+       color:var(--text); text-decoration:none; font:inherit; font-size:16.5px; font-weight:500;
+       cursor:pointer; transition:transform .12s ease, border-color .2s ease, background .2s ease;
+       -webkit-tap-highlight-color:transparent}
+  .btn:active{transform:scale(.98)}
+  .btn:hover{border-color:var(--gold3)}
+  .btn .ic{width:40px;height:40px;flex:0 0 40px;border-radius:12px;display:grid;place-items:center;
+           background:rgba(212,175,95,.12); color:var(--gold)}
+  .btn .ic svg{width:22px;height:22px}
+  .btn .lbl{flex:1; text-align:right}
+  .btn .sub{display:block; font-size:12.5px; color:var(--muted); font-weight:400; margin-top:2px}
+  .btn .arr{color:var(--gold3); font-size:18px}
+
+  .btn.primary{background:linear-gradient(135deg,#e7c97e,#c99a45 55%,#b4842f); color:#1a130a;
+               border:0; font-weight:700; box-shadow:0 10px 26px -10px rgba(212,175,95,.6)}
+  .btn.primary .ic{background:rgba(26,19,10,.14); color:#1a130a}
+  .btn.primary .sub{color:#3d2c12}
+  .btn.primary .arr{color:#1a130a}
+
+  .row{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  .row .btn{flex-direction:column; gap:8px; padding:16px 10px; text-align:center; margin-bottom:12px}
+  .row .btn .lbl{text-align:center}
+
+  .section-title{color:var(--muted); font-size:13px; margin:18px 4px 10px; letter-spacing:.3px}
+  .hours{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 18px; margin-bottom:12px}
+  .hours .h{display:flex; justify-content:space-between; padding:7px 0; font-size:15px}
+  .hours .h + .h{border-top:1px dashed var(--line)}
+  .hours .h.now{color:var(--gold2); font-weight:700}
+  .hours .h span:last-child{direction:rtl}
+  .stars{color:var(--gold); letter-spacing:2px; font-size:13px}
+
+  footer{text-align:center; color:#6f6553; font-size:12px; margin-top:22px}
+  .toast{position:fixed; bottom:calc(24px + env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%) translateY(20px);
+         background:#2a241c; color:var(--gold2); border:1px solid var(--line); padding:10px 18px; border-radius:12px;
+         font-size:14px; opacity:0; transition:.25s; pointer-events:none}
+  .toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <picture>
+      <source srcset="logo.webp" type="image/webp">
+      <img class="logo" src="logo.png" alt="Maryam Beauty Center" width="640" height="370">
+    </picture>
+    <h1>صالون مريم للسيدات</h1>
+    <p class="tag">أهلاً فيكِ، كل اللي بتحتاجيه بكبسة وحدة</p>
+    <div id="status" class="status" hidden><span class="dot"></span><span id="status-text"></span></div>
+  </header>
+
+  <a class="btn primary" id="book" href="#" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 10h18M12 14v4M10 16h4"/></svg></span>
+    <span class="lbl">احجزي موعد<span class="sub">رسالة جاهزة على واتساب</span></span>
+    <span class="arr">‹</span>
+  </a>
+
+  <div class="row">
+    <a class="btn" id="wa" href="#" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.3 3 6.4 6.4 6.4l1.2-1.4-1.9-1-1 .8a4.6 4.6 0 0 1-2.9-2.9l.8-1-1-1.9z" fill="currentColor" stroke-width="1"/></svg></span>
+      <span class="lbl">WhatsApp</span>
+    </a>
+    <a class="btn" id="call" href="#">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>
+      <span class="lbl">اتصلي بنا</span>
+    </a>
+    <a class="btn" id="ig" href="#" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+      <span class="lbl">Instagram</span>
+    </a>
+    <a class="btn" id="fb" href="#" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v9h4v-9h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></span>
+      <span class="lbl">Facebook</span>
+    </a>
+  </div>
+
+  <a class="btn" id="map" href="#" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+    <span class="lbl">موقعنا على الخريطة<span class="sub">افتحي الاتجاهات على Google Maps</span></span>
+    <span class="arr">‹</span>
+  </a>
+
+  <a class="btn" id="review" href="#" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.3l6.2 3.7-1.6-7 5.4-4.7-7.2-.6L12 2 9.2 8.7 2 9.3l5.4 4.7-1.6 7z"/></svg></span>
+    <span class="lbl">قيّمينا على جوجل<span class="sub"><span class="stars">★★★★★</span> رأيك بيفرق معنا</span></span>
+    <span class="arr">‹</span>
+  </a>
+
+  <div class="row">
+    <a class="btn" href="maryam.vcf">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7M19 8v6M16 11h6"/></svg></span>
+      <span class="lbl">احفظي رقمنا</span>
+    </a>
+    <button class="btn" id="share" type="button">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></span>
+      <span class="lbl">شاركي الصفحة</span>
+    </button>
+  </div>
+
+  <p class="section-title">ساعات الدوام · يومياً</p>
+  <div class="hours">
+    <div class="h" id="h-winter"><span>الشتاء</span><span>10 صباحاً – 7 مساءً</span></div>
+    <div class="h" id="h-summer"><span>الصيف</span><span>10 صباحاً – 8 مساءً</span></div>
+  </div>
+
+  <footer>© <span id="yr"></span> Maryam Beauty Center</footer>
+</div>
+<div class="toast" id="toast">تم نسخ الرابط ✓</div>
+
+<script>
+  // ====== Edit salon details here ======
+  const SALON = {
+    phoneLocal: "0795183306",
+    phoneIntl:  "962795183306",
+    bookingMsg: "مرحبا، بدي أحجز موعد في صالون مريم 🌸",
+    instagram:  "https://www.instagram.com/mariam.beauty_center/",
+    facebook:   "https://www.facebook.com/share/1FoS2fD21T/",
+    maps:       "https://maps.app.goo.gl/K56Mr17XB7GtupHE9",
+    review:     "https://maps.app.goo.gl/K56Mr17XB7GtupHE9",  // later: Google review link
+    pageUrl:    "https://mariambeautysalon.github.io/",
+    // Working hours (24h). Summer = months listed below (1 = January).
+    summerMonths: [4, 5, 6, 7, 8, 9, 10],
+    summer: { open: 10, close: 20 },
+    winter: { open: 10, close: 19 },
+    closedDays: []   // e.g. [5] to close on Friday (0 = Sunday ... 6 = Saturday)
+  };
+  // =====================================
+
+  const $ = id => document.getElementById(id);
+  $("book").href   = "https://wa.me/" + SALON.phoneIntl + "?text=" + encodeURIComponent(SALON.bookingMsg);
+  $("wa").href     = "https://wa.me/" + SALON.phoneIntl;
+  $("call").href   = "tel:+" + SALON.phoneIntl;
+  $("ig").href     = SALON.instagram;
+  $("fb").href     = SALON.facebook;
+  $("map").href    = SALON.maps;
+  $("review").href = SALON.review;
+  $("yr").textContent = new Date().getFullYear();
+
+  // Open / closed status, always in Amman time regardless of the visitor's phone settings
+  function ammanNow() {
+    const parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Asia/Amman", hour12: false, month: "numeric",
+      weekday: "short", hour: "numeric", minute: "numeric"
+    }).formatToParts(new Date());
+    const get = t => (parts.find(p => p.type === t) || {}).value;
+    const days = { Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6 };
+    return { month: +get("month"), day: days[get("weekday")], hour: +get("hour") % 24, minute: +get("minute") };
+  }
+  function fmtHour(h) {
+    const ampm = h < 12 ? "صباحاً" : "مساءً";
+    const h12 = h % 12 === 0 ? 12 : h % 12;
+    return h12 + " " + ampm;
+  }
+  function updateStatus() {
+    try {
+      const n = ammanNow();
+      const isSummer = SALON.summerMonths.includes(n.month);
+      const hrs = isSummer ? SALON.summer : SALON.winter;
+      $(isSummer ? "h-summer" : "h-winter").classList.add("now");
+      const t = n.hour + n.minute / 60;
+      const closedToday = SALON.closedDays.includes(n.day);
+      const open = !closedToday && t >= hrs.open && t < hrs.close;
+      const box = $("status");
+      box.classList.add(open ? "open" : "closed");
+      $("status-text").textContent = open
+        ? "مفتوح الآن · لغاية الساعة " + fmtHour(hrs.close)
+        : (closedToday || t >= hrs.close ? "مغلق الآن · منفتح بكرا الساعة " : "مغلق الآن · منفتح الساعة ") + fmtHour(hrs.open);
+      box.hidden = false;
+    } catch (e) { /* older browsers: just hide the badge */ }
+  }
+  updateStatus();
+
+  // Share
+  $("share").addEventListener("click", async () => {
+    const data = { title: "صالون مريم للسيدات", text: "صالون مريم للسيدات", url: SALON.pageUrl };
+    if (navigator.share) { try { await navigator.share(data); } catch (e) {} return; }
+    try { await navigator.clipboard.writeText(SALON.pageUrl); } catch (e) {}
+    const t = $("toast"); t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 1800);
+  });
+</script>
+</body>
+</html>
